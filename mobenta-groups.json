@@ -13,7 +13,7 @@
         },
         {
           "id": "46d742a8-56de-4f64-8746-f01e87e325a4",
-          "url": "/dogal-agac-masif-koseli-yan-sehpa-agac-ayak-1",
+          "url": "/dogal-agac-masif-koseli-yan-sehpa-agac-ayak-",
           "size": "40x30",
           "width": "40",
           "depth": "30",
@@ -17016,6 +17016,42 @@
           "depth": "",
           "color_type": "1 Renk",
           "colors": "BZ"
+        },
+        {
+          "id": "30213950-5181-4641-9f4e-4260eab93002",
+          "url": "/spira-pillar-masif-ahsap-lambader-aydinlatma---cv",
+          "size": "",
+          "width": "",
+          "depth": "",
+          "color_type": "1 Renk",
+          "colors": "CV"
+        },
+        {
+          "id": "3c230899-c67c-4eb8-a013-03ec4d324ff0",
+          "url": "/spira-pillar-masif-ahsap-lambader-aydinlatma---ig",
+          "size": "",
+          "width": "",
+          "depth": "",
+          "color_type": "1 Renk",
+          "colors": "IG"
+        },
+        {
+          "id": "9cb649dc-5e5e-4388-b958-f37745255f01",
+          "url": "/spira-pillar-masif-ahsap-lambader-aydinlatma---ye",
+          "size": "",
+          "width": "",
+          "depth": "",
+          "color_type": "1 Renk",
+          "colors": "YE"
+        },
+        {
+          "id": "b42d2301-101c-46e4-9d36-e17e42213f32",
+          "url": "/spira-pillar-masif-ahsap-lambader-aydinlatma---an",
+          "size": "",
+          "width": "",
+          "depth": "",
+          "color_type": "1 Renk",
+          "colors": "AN"
         }
       ]
     }
