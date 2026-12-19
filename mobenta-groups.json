@@ -55,6 +55,33 @@
           "depth": "30",
           "color_type": "1 Renk",
           "colors": "AC"
+        },
+        {
+          "id": "f7c2fec2-c8fc-40e1-9581-5eaf9178534b",
+          "url": "/basic-side-masif-ahsap-yan-sehpa-ahsap-ayakli---40x30-tk",
+          "size": "40x30",
+          "width": "40",
+          "depth": "30",
+          "color_type": "1 Renk",
+          "colors": "TK"
+        },
+        {
+          "id": "9f37ac24-aa39-45f6-8365-c60e653d3c09",
+          "url": "/basic-side-masif-ahsap-yan-sehpa-ahsap-ayakli---40x30-an",
+          "size": "40x30",
+          "width": "40",
+          "depth": "30",
+          "color_type": "1 Renk",
+          "colors": "AN"
+        },
+        {
+          "id": "b5753075-4920-42b9-815f-cd5ee34b390f",
+          "url": "/basic-side-masif-ahsap-yan-sehpa-ahsap-ayakli---40x30-ig",
+          "size": "40x30",
+          "width": "40",
+          "depth": "30",
+          "color_type": "1 Renk",
+          "colors": "IG"
         }
       ]
     },
@@ -2398,6 +2425,51 @@
           "depth": "30",
           "color_type": "1 Renk",
           "colors": "TK"
+        },
+        {
+          "id": "0e9c3ba6-139a-434c-821b-e4026e79f0de",
+          "url": "/basic-c-slide-masif-ahsap-laptop-sehpasi-c-sehpa---50x30-bz",
+          "size": "50x30",
+          "width": "50",
+          "depth": "30",
+          "color_type": "1 Renk",
+          "colors": "BZ"
+        },
+        {
+          "id": "8ebda46d-6a51-43e7-bef9-34af08ecff96",
+          "url": "/basic-c-slide-masif-ahsap-laptop-sehpasi-c-sehpa---50x30-cv",
+          "size": "50x30",
+          "width": "50",
+          "depth": "30",
+          "color_type": "1 Renk",
+          "colors": "CV"
+        },
+        {
+          "id": "efda3274-ec16-43e2-a3b9-cc209b1321ca",
+          "url": "/basic-c-slide-masif-ahsap-laptop-sehpasi-c-sehpa---50x30-ig",
+          "size": "50x30",
+          "width": "50",
+          "depth": "30",
+          "color_type": "1 Renk",
+          "colors": "IG"
+        },
+        {
+          "id": "7b3af9c5-c587-4680-b468-0505d7e2d777",
+          "url": "/basic-c-slide-masif-ahsap-laptop-sehpasi-c-sehpa---50x30-an",
+          "size": "50x30",
+          "width": "50",
+          "depth": "30",
+          "color_type": "1 Renk",
+          "colors": "AN"
+        },
+        {
+          "id": "ed6fc0b8-12e3-4046-ac96-d67de7652d97",
+          "url": "/basic-c-slide-masif-ahsap-laptop-sehpasi-c-sehpa---50x30-ye",
+          "size": "50x30",
+          "width": "50",
+          "depth": "30",
+          "color_type": "1 Renk",
+          "colors": "YE"
         }
       ]
     },
@@ -16464,15 +16536,6 @@
           "depth": "",
           "color_type": "2 Renk",
           "colors": "BZ-YE"
-        },
-        {
-          "id": "284e33d5-bdee-4227-94f3-3c0372b0f225",
-          "url": "/tier-lift-2-masif-ahsap-2-katli-makyaj-organizeri-ve-sunum-standi-bz-ig-1",
-          "size": "",
-          "width": "",
-          "depth": "",
-          "color_type": "2 Renk",
-          "colors": "BZ-IG"
         },
         {
           "id": "8203acf2-5c5e-429f-aad9-49bbda6f11a9",
